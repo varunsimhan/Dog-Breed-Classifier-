@@ -1,0 +1,27 @@
+{
+  "_note": "General, commonly reported breed predispositions for information only. Not a diagnosis or veterinary advice. Keys must match the breed names in config.BREEDS.",
+  "Chihuahua": {
+    "health_notes": ["Dental disease", "Patellar luxation (slipping kneecap)", "Tracheal collapse", "Hypoglycaemia in very small puppies"]
+  },
+  "golden_retriever": {
+    "health_notes": ["Hip and elbow dysplasia", "Certain cancers (e.g. hemangiosarcoma, lymphoma)", "Subaortic stenosis (heart)", "Skin allergies and hot spots"]
+  },
+  "Labrador_retriever": {
+    "health_notes": ["Obesity", "Hip and elbow dysplasia", "Ear infections (otitis externa)", "Exercise-induced collapse (inherited)"]
+  },
+  "German_shepherd": {
+    "health_notes": ["Hip and elbow dysplasia", "Degenerative myelopathy", "Bloat (gastric dilatation-volvulus)", "Exocrine pancreatic insufficiency"]
+  },
+  "Siberian_husky": {
+    "health_notes": ["Inherited eye disease (juvenile cataracts, corneal dystrophy, progressive retinal atrophy)", "Hip dysplasia", "Zinc-responsive dermatosis", "Heat sensitivity"]
+  },
+  "pug": {
+    "health_notes": ["Brachycephalic obstructive airway syndrome", "Corneal ulcers and eye injuries", "Skin-fold dermatitis", "Heat intolerance and obesity"]
+  },
+  "beagle": {
+    "health_notes": ["Ear infections", "Obesity", "Intervertebral disc disease", "Epilepsy and hypothyroidism"]
+  },
+  "Pomeranian": {
+    "health_notes": ["Patellar luxation", "Tracheal collapse", "Dental disease", "Alopecia X (coat loss)"]
+  }
+}
